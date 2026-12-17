@@ -54,12 +54,12 @@ layers:
   - I
   - O
   - P
-  - {t: A, h: SCRL_L_R_Layer}
+  - A
   - S
   - D
   - F
   - G
-  - A
+  - {t: LEFT ALT, h: SCRL_L_R_Layer}
   - H
   - J
   - K
@@ -69,7 +69,7 @@ layers:
   - X
   - C
   - V
-  - {t: B, h: bluetooth}
+  - B
   - {t: LANGUAGE 1, h: mark}
   - LANGUAGE 2
   - N
@@ -128,7 +128,7 @@ layers:
   - {t: ▽, type: trans}
   - {type: held}
   - DELETE
-  - {t: ▽, type: trans}
+  - bluetooth
   mark:
   - '!'
   - '@'
@@ -198,7 +198,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - '&bootloader'
   - {t: ▽, type: trans}
@@ -212,9 +212,9 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {type: held}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: held}
   '3':
   - {t: ▽, type: trans}
   - Ctl+Sft+TAB
@@ -302,12 +302,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
-- p: [39, 38]
-  k: {t: ESC, h: bluetooth}
-- p: [1, 9]
-  k: {t: win_default, h: toggle}
-- p: [29, 9]
-  k: {t: mac_default, h: toggle}
 - p: [18, 19]
   k: '&mkp LCLK'
 - p: [19, 20]
